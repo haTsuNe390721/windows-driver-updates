@@ -1,1 +1,1 @@
-{"channel":"stable","version":"2.9.0.0","url":"WindowsDriverMonitor-2.9.0.0.exe","sha256":"8950f9392b543764033fedd941932632aa9de9fd377e816998787683b261f6cb","mandatory":false,"minVersion":"2.0.0.0","publishedAt":"2026-12-21T22:09:42+08:00","notes":"加入安全自动更新、签名清单校验、原子替换和失败回滚。"}
+{"channel":"stable","version":"3.0.0.0","url":"WindowsDriverMonitor-3.0.0.0.exe","sha256":"133f905769b736de7a70aea0dcb17328a421fb0412bc44920ffb811a977fc6c1","mandatory":false,"minVersion":"2.0.0.0","publishedAt":"2026-12-24T22:54:15+08:00","notes":"升级至 3.0.0.0 版本。"}
